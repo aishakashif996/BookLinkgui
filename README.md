@@ -1,5 +1,5 @@
 
-https://github.com/aishakashif996/BookLinkgui/blob/main/README.md
+https://github.com/aishakashif996/BookLinkgui
 
 # BookLink
 
