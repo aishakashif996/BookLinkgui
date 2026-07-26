@@ -1,4 +1,6 @@
-github.com/Aishakashif996/BookLink
+
+https://github.com/aishakashif996/BookLinkgui/blob/main/README.md
+
 # BookLink
 
 BookLink is a Python GUI-based Book Donation and Exchange System.
